@@ -20,3 +20,7 @@ truncation_symbol = ''
 [golang]
 format = 'via [🏎💨 $version](bold cyan) '
 
+[battery]
+full_symbol = '🔋 '
+charging_symbol = '⚡️ '
+discharging_symbol = '💀 '

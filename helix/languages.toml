@@ -27,17 +27,9 @@ args= ["lsp"]
 
 [[language]]
 name = "templ"
-language-id = "templ"
 auto-format = true
-scope = "source.templ"
-injection-regex = "templ"
-grammar = "templ"
-file-types = ["templ"]
-roots = ["go.work", "go.sum"]
-comment-token = "//"
 indent = { tab-width = 4, unit = " " }
-formatter = { command = "templ" , args = ["fmt"] }
-language-servers = ["tailwindcss-ls", "vscode-html-language-server", "templ"]
+language-servers = ["templ", "tailwindcss-ls", "vscode-html-language-server"]
 
 
 

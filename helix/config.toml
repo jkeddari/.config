@@ -1,4 +1,4 @@
-theme = "gruvbox_dark_soft"
+theme = "gruvbox_nobackground"
 
 [editor]
 true-color = true
@@ -6,6 +6,10 @@ bufferline = "always"
 
 [editor.file-picker]
 hidden = true
+ignore = true
+git-ignore = true
+git-global = true
+git-exclude = true
 
 [editor.cursor-shape]
 insert = "bar"
@@ -17,3 +21,4 @@ C-k = ["extend_to_line_bounds", "delete_selection", "move_line_up", "paste_befor
 
 [keys.normal.C-y]
 y = ":sh wezterm cli split-pane --left --percent 30 -- ~/.config/helix/wezilix.sh $WEZTERM_PANE open         > /dev/null"
+

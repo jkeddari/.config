@@ -1,0 +1,19 @@
+# Secrets
+[ -f "$HOME/.env" ] && source "$HOME/.env"
+
+# Use Neovim as default editor
+export EDITOR="hx"
+export VISUAL="hx"
+
+# Add /usr/local/bin to the beginning of the PATH environment variable.
+# This ensures that executables in /usr/local/bin are found before other directories in the PATH.
+export PATH="/usr/local/bin:$PATH"
+
+# Hide computer name in terminal
+export DEFAULT_USER="$(whoami)"
+
+# Go configuration
+export GOPATH=$HOME/.go
+
+# Personnal script Path
+export PATH="~/.scripts:~/.go/bin:$PATH"

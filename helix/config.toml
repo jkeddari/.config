@@ -4,6 +4,18 @@ theme = "gruvbox_nobackground"
 true-color = true
 bufferline = "always"
 
+[editor.auto-save]
+auto-format = true
+focus-lost = true
+after-delay.enable = true
+after-delay.timeout = 750
+
+[editor.auto-reload]
+enable = true
+discard-modified = true
+poll.enable = true
+poll.interval = 1000
+
 [editor.file-picker]
 hidden = true
 ignore = true

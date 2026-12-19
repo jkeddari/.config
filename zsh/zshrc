@@ -1,10 +1,7 @@
-# eval "$(~/.local/bin/cursor-agent shell-integration zsh)"
 # zsh Options
 setopt HIST_IGNORE_ALL_DUPS
 
 export PATH="$HOME/.local/bin:$PATH"
-
-# eval "$(/opt/homebrew/bin/codex completion zsh)"
 
 # Custom zsh
 [ -f "$HOME/.config/zsh/custom.zsh" ] && source "$HOME/.config/zsh/custom.zsh"

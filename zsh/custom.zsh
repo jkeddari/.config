@@ -1,13 +1,13 @@
 # Homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+# Native Zsh completion
+autoload -Uz compinit
+compinit
+
 # Starship
 export STARSHIP_CONFIG="$HOME/.config/starship.toml"
 eval "$(starship init zsh)"
-# starship config palette $STARSHIP_THEME
-
-# Personnal script Path
-export PATH=$PATH:~/.scripts:~/.go/bin
 
 # Activate syntax highlighting
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

@@ -1,0 +1,11 @@
+// The Helix tab added by Ctrl+A, i when the current tab becomes GitUI.
+layout {
+    pane size="80%" command="/bin/zsh" {
+        args "-ic" "hx; exec /bin/zsh -i"
+    }
+    pane size="20%"
+    pane size=1 borderless=true {
+        plugin location="workspace-bar"
+    }
+}
+

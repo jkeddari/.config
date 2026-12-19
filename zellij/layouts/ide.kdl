@@ -1,0 +1,24 @@
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="workspace-bar"
+        }
+    }
+
+    tab name="gitui" {
+        pane command="/bin/zsh" {
+            args "-ic" "gitui; exec /bin/zsh -i"
+        }
+    }
+    tab name="helix" split_direction="horizontal" {
+        pane size="80%" command="/bin/zsh" {
+            args "-ic" "hx; exec /bin/zsh -i"
+        }
+        pane size="20%"
+    }
+    tab name="shell" focus=true {
+        pane
+    }
+}
+

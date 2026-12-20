@@ -12,3 +12,10 @@ export PATH="$HOME/.local/bin:$PATH"
 # Work
 [ -f "$HOME/.config/zsh/work.zsh" ] && source "$HOME/.config/zsh/work.zsh"
 export PATH="/opt/homebrew/opt/mysql-client/bin:$PATH"
+
+# Start Zellij in the Codex desktop terminal.
+if [[ -o interactive && -t 0 && -t 1 && -n ${CODEX_APP_TITLE:-} && -z ${ZELLIJ:-} ]] && (( $+commands[zellij] )); then
+  # Let shells inside Zellij load the regular Zsh configuration.
+  export ZDOTDIR="$HOME"
+  exec zellij
+fi

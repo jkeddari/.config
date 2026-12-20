@@ -64,7 +64,7 @@ auto_layout false
 pane_frames false
 copy_command "pbcopy"
 scrollback_editor "hx"
-on_force_close "detach"
+on_force_close "quit"
 on_quit "ask_detach"
 session_serialization true
 show_release_notes false

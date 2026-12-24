@@ -1,4 +1,4 @@
-// The Helix tab added by Ctrl+A, i when the current tab becomes GitUI.
+// Standalone Helix tab with a shell pane and the custom bar.
 layout {
     pane size="80%" command="/bin/zsh" {
         args "-ic" "hx; exec /bin/zsh -i"
